@@ -1,13 +1,13 @@
-# Analizing-Fit
-The command is:
-python fit_analyzer.py shinrin.fit
+# analyzer
+Extracts data from .fit
 
-If Google Colab, the command is:
-!pip install fitparse folium plotly numpy pandas
-!python fit_analyzer.py shinrin.fit
+Usage:
+1. Exchange db file to fit file by:
+	python db_to_fit.py LOG_2026_05_02_11_45_19.db
+2. Extract data from fit file by:
+	python fit_interactive_plot2.py LOG_2026_05_02_11_45_19.fit
 
-Note replace shinrin.fit with fit file you want.
-
-Some browser reject running the output html files, I checked using Chrome.
-It runs correctly.
-
+or Run in Google Colab:
+1. !pip install fitparse
+2. !python db_to_fit.py LOG_2026_05_02_11_45_19.db
+3. !python fit_interactive_plot2.py LOG_2026_05_02_11_45_19.fit
